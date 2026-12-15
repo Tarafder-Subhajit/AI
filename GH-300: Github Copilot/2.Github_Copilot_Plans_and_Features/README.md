@@ -10,5 +10,8 @@
   <img width="962" height="400" alt="image" src="https://github.com/user-attachments/assets/13c349bf-2504-43d3-b1b9-b0786a00a096" />
 
 - Copilot code completion, inline chat & smart actions: 
-<img width="772" height="400" alt="image" src="https://github.com/user-attachments/assets/1b025534-f5d3-4542-8fdc-741ddfce3428" />  
+<img width="772" height="400" alt="image" src="https://github.com/user-attachments/assets/1b025534-f5d3-4542-8fdc-741ddfce3428" />
+
+- <img width="901" height="401" alt="image" src="https://github.com/user-attachments/assets/b373fc71-904d-4010-9498-920437a3f377" />
+
 
