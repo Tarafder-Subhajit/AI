@@ -14,4 +14,8 @@
 
 - <img width="901" height="401" alt="image" src="https://github.com/user-attachments/assets/b373fc71-904d-4010-9498-920437a3f377" />
 
+# 2. Copilot chat and context
+- shortcut for inline chat = **ctrl + I**
+- We can open chat interface in ide editor, ide terminal or by clicking the chat icon.  
+
 
