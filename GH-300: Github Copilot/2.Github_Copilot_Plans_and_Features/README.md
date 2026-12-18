@@ -16,6 +16,34 @@
 
 # 2. Copilot chat and context
 - shortcut for inline chat = **ctrl + I**
-- We can open chat interface in ide editor, ide terminal or by clicking the chat icon.  
+- We can open chat interface in ide editor, ide terminal or by clicking the chat icon.
+<img width="1147" height="452" alt="image" src="https://github.com/user-attachments/assets/6c00cf84-daaf-42f7-992e-4edf20300fc1" />
+<img width="1131" height="532" alt="image" src="https://github.com/user-attachments/assets/572f2633-382c-47e1-88ba-36be944b1cf8" />  
+
+- @Participant is an expert you address by name. It brings its own context to your question.   
+- Example: @github for github specific copilot skills, @vscode for vscode features and commands, @terminal for terminal shell contexts  
+- A #variable points to a specific context.
+<img width="1117" height="532" alt="image" src="https://github.com/user-attachments/assets/19fe19db-a7b2-4924-9cf5-d9474056a436" />
+
+- Modes: **ASK** mode answers questions, **EDIT** picks the line and review each change, **AGENT** mode edits code, runs command & iterates on result, **PLAN** mode plans the work before implementation
+<img width="1115" height="390" alt="image" src="https://github.com/user-attachments/assets/660d7c65-c2a3-45cc-9027-233703ff0b8c" />
+<img width="1127" height="276" alt="image" src="https://github.com/user-attachments/assets/993814ad-1ca7-44f4-95ba-6dd09f80978b" />
+<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/6ef87814-7b08-42b0-8392-5f2285e6f03d" />
+<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/786d6bf6-333c-4aaa-9c36-02f41b403e8b" />
+<img width="515" height="347" alt="image" src="https://github.com/user-attachments/assets/38d6b10d-3487-4d86-ba56-c9e469ce8680" />
+<img width="987" height="572" alt="image" src="https://github.com/user-attachments/assets/95c3b934-be9c-4aeb-8af9-13a06950c933" />
+
+- **Manage ignored files in copilot with .gitignore:**
+<img width="976" height="512" alt="image" src="https://github.com/user-attachments/assets/b778be3b-5e5d-48dd-8889-91e16630135a" />
+
+
+
+
+
+
+
+
+
+
 
 
