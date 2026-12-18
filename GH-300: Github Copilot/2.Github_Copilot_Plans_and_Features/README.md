@@ -36,6 +36,15 @@
 - **Manage ignored files in copilot with .gitignore:**
 <img width="976" height="512" alt="image" src="https://github.com/user-attachments/assets/b778be3b-5e5d-48dd-8889-91e16630135a" />
 
+# 3. Agents and copilot CLI
+- Copilot works as an agent. It does tasks in 3 places: IDE, CLOUD & Terminal
+- **Agent mode, copilot edits and MCP**: In VS Code, Edit mode is removed and agent mode is used. JetBrains IDE used edit mode.
+<img width="1177" height="580" alt="image" src="https://github.com/user-attachments/assets/752ad564-f298-45a8-9fc1-fda85ee6be4b" />
+
+  Tool Permissions: Copilot proposes a terminal command -> you approves [using ALLOW ONCE] or reject [SKIP] -> It runs/cancels.
+<img width="1112" height="537" alt="image" src="https://github.com/user-attachments/assets/f15e9acb-50ab-403d-a417-6bfbf595a1eb" />
+
+
 
 
 
