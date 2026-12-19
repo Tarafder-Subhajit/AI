@@ -99,6 +99,34 @@
 
 The REST API automates copilot seat management. When org removes copilot for members or team, their seats remain in pending cancellation status until the end of current billing cycle.
 
+# 5. Custom Instructions & Prompt files
+- Custom instructions are like a built-in guide that tells Copilot how your project works. They let you define coding rules, naming styles, or language preferences, all in one place.
+- You write your instructions in markdown files -> Copilot reads those files in VS Code, Visual Studio, Copilot CLI, or on github.com -> includes them in its chat context
+<img width="975" height="437" alt="image" src="https://github.com/user-attachments/assets/821d2c4c-5948-4e75-aa9e-93c4f6414729" />
+
+- **PROMPT FILES:** Prompt Files are reusable Markdown files containing instructions for specific tasks.
+- Typical workspace location -> .github/prompts/
+- Filename extension -> .prompt.md
+<img width="901" height="332" alt="image" src="https://github.com/user-attachments/assets/4d8bd8c3-3b0a-4909-bd02-414752bfb9ea" />
+
+# 6. Agent skills
+- Agent Skills are reusable packages of instructions, scripts, and resources that enable GitHub Copilot agents to perform specialized tasks.
+- Agent Skills extend what Copilot can do, while Custom Instructions primarily guide how Copilot should behave.
+- Example: Suppose you regularly troubleshoot failed GitHub Actions workflows. Normally, you might ask Copilot to Check the failed GitHub Actions workflow, identify the failing job, analyze the logs, find the root cause, and suggest a fix. Instead, you create a skill called github-actions-debugging. Now you can ask: Debug my failed GitHub Actions workflow. Copilot can identify the relevant skill and follow its predefined troubleshooting process.
+<img width="1127" height="552" alt="image" src="https://github.com/user-attachments/assets/b2ed9ada-1463-441e-8a22-1c253409324d" />
+<img width="1011" height="710" alt="image" src="https://github.com/user-attachments/assets/cd2a3cc5-5725-40ce-a9cd-697f008a358c" />
+<img width="1042" height="752" alt="image" src="https://github.com/user-attachments/assets/681e8b70-5038-466e-a213-6f2846b45485" />
+<img width="1017" height="416" alt="image" src="https://github.com/user-attachments/assets/3bae323a-0db1-4711-b89b-0ffd6d6d8c08" />
+<img width="1007" height="522" alt="image" src="https://github.com/user-attachments/assets/8bd5d2e5-e6c8-470d-a535-60710c900bb7" />
+
+
+
+
+
+
+
+
+
 
 
 
