@@ -80,6 +80,7 @@
 
 - **Manage copilot policies for an org:**
 - Policies decide which features and models that members of an organization can use.
+- Configure the policies in organization settings
 - Policies apply to users who get their co-pilot business or co-pilot enterprise seat from this organization.
 - There are policy groups:
   - Features & Surfaces: Cloud, CLI, Editor preview, web search
