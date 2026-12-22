@@ -1,11 +1,11 @@
 https://mscertquiz.com/blog/gh-300-cheat-sheet
 
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/3150ba61-0622-4778-8fb7-be0c51a5f48f" />
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/93dc6a8a-b037-4f8d-a090-0d27a3f26706" />
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/60cf1c70-4233-4db8-8f5a-bcec743acf52" />
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ead2a6c3-d4e0-455f-9270-abca43354e06" />
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/b0660a49-ef7d-4e71-b953-0b4211da24a6" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/3150ba61-0622-4778-8fb7-be0c51a5f48f" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/93dc6a8a-b037-4f8d-a090-0d27a3f26706" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/60cf1c70-4233-4db8-8f5a-bcec743acf52" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/ead2a6c3-d4e0-455f-9270-abca43354e06" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b0660a49-ef7d-4e71-b953-0b4211da24a6" />
 
 
 
