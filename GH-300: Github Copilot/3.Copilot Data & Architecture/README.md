@@ -11,6 +11,9 @@
   <img width="1157" height="497" alt="image" src="https://github.com/user-attachments/assets/f81eff48-56f0-4149-bb65-0013a2b7da70" />
   <img width="582" height="467" alt="image" src="https://github.com/user-attachments/assets/4f23220b-1df8-4cba-8471-a0beb52fc60f" />
 
+  - Copilot Pro subscribers can disable the use of their data for AI model training in Copilot settings. because content filters do not guarantee that confidential data is removed. Developers must consider what context they send.
+  - Copilot Pro subscribers can disable the use of their data for AI model training in Copilot settings.
+
 
 
 
