@@ -13,6 +13,7 @@
 
   - Copilot Pro subscribers can disable the use of their data for AI model training in Copilot settings. because content filters do not guarantee that confidential data is removed. Developers must consider what context they send.
   - Copilot Pro subscribers can disable the use of their data for AI model training in Copilot settings.
+  - IDE --> Proxy --> Toxicity Filter --> LLM : data flow
 
 
 
