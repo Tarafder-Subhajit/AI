@@ -5,6 +5,8 @@
 <img width="1117" height="536" alt="image" src="https://github.com/user-attachments/assets/02b44733-70bf-411a-8db0-6ec12c737de8" />
 <img width="1121" height="550" alt="image" src="https://github.com/user-attachments/assets/d9437670-637e-4c5b-bce8-7deaceb47dc2" />
 <img width="1102" height="417" alt="image" src="https://github.com/user-attachments/assets/bbac36be-52d4-4580-a3ef-fd85f649fb7b" />
+<img width="997" height="300" alt="image" src="https://github.com/user-attachments/assets/324bad4d-5fb8-4acb-9093-f7850697f33b" />
+
 
 
 - **GITHUB COPILOT DATA PRIVACY:**
