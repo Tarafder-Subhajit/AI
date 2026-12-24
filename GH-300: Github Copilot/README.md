@@ -21,6 +21,14 @@ https://mscertquiz.com/blog/gh-300-cheat-sheet
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/908a65f2-1964-481d-b0c5-e08bbff509c9" />
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/17216def-f942-49d0-aea5-56c3eb46ed13" />
 
+- An organization wants to export Copilot engagement data, including active users and usage by feature and IDE, for an adoption review. Which API should it use?
+-> Organization audit log REST API: This answer is incorrect because audit logs record administrative and security events, such as policy changes, rather than the requested engagement metrics.
+-> Copilot usage metrics REST API: This answer is correct because the usage metrics API provides reports for analyzing Copilot adoption and activity.
+Overall explanation
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/06cf48ac-f4ad-4854-b7c6-b5ecd5eaaf37" />
+
+
 
 
 
