@@ -14,6 +14,12 @@ https://mscertquiz.com/blog/gh-300-cheat-sheet
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/bd277d11-b50a-4747-99c5-56b7a2ecdcd4" />
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/939755ce-c4a2-47d1-909b-6cc70a8305f6" />
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b6eec835-ae56-46d7-b37b-9aab882779a4" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/f7a60144-6685-4229-a033-4bbe7de236e2" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/a3eb1509-bddd-4404-9c28-326ca4ffd763" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/7dc0780f-0e57-4436-aec3-4e5d11e021e7" />
+
+
+
 
 
 
