@@ -31,6 +31,8 @@ Overall explanation
 - A bilingual team plans to prompt Copilot Chat in English and another natural language. Which expectation is consistent with its documented language support?
   Performance can differ because Copilot Chat is optimized primarily for English.
 
+- Copilot user-management endpoints for adding teams to the organization's subscription. Explanation: This answer is correct because Copilot user-management endpoints support assigning seats to selected teams. reading an audit trail does not assign Copilot seats.
+
 
 
 
