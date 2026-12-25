@@ -17,6 +17,11 @@
   - Copilot Pro subscribers can disable the use of their data for AI model training in Copilot settings.
   - IDE --> Proxy --> Toxicity Filter --> LLM : data flow
 
+<img width="830" height="607" alt="image" src="https://github.com/user-attachments/assets/65133da2-8ccd-4960-9843-7628edd237b5" />
+<img width="907" height="451" alt="image" src="https://github.com/user-attachments/assets/e5a5c44f-1d6e-4e8f-b242-02a3e65d6a49" />
+
+
+
 
 
 
