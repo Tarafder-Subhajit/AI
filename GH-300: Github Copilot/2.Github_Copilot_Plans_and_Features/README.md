@@ -33,6 +33,8 @@
 <img width="515" height="347" alt="image" src="https://github.com/user-attachments/assets/38d6b10d-3487-4d86-ba56-c9e469ce8680" />
 <img width="987" height="572" alt="image" src="https://github.com/user-attachments/assets/95c3b934-be9c-4aeb-8af9-13a06950c933" />
 
+semantic indexing supports finding relevant code as context for the answer.
+
 - **Manage ignored files in copilot with .gitignore:**
 <img width="976" height="512" alt="image" src="https://github.com/user-attachments/assets/b778be3b-5e5d-48dd-8889-91e16630135a" />
 
