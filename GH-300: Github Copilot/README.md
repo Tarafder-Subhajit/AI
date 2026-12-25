@@ -33,6 +33,9 @@ Overall explanation
 
 - Copilot user-management endpoints for adding teams to the organization's subscription. Explanation: This answer is correct because Copilot user-management endpoints support assigning seats to selected teams. reading an audit trail does not assign Copilot seats.
 
+- Next Edit Suggestion: next edit suggestions predict a related change and use a gutter arrow and Tab navigation to show where it belongs.
+  Ghost-text completion at the current cursor: ordinary ghost-text completion appears at the current cursor rather than using this navigation to a predicted edit elsewhere.
+
 
 
 
