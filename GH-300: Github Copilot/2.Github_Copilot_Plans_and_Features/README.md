@@ -93,7 +93,6 @@ semantic indexing supports finding relevant code as context for the answer.
 - In enterprise, admin set policies and let Orgs decide.
 - When User gets copilot from several orgs of same enterprise, then the LEAST RESTRICTIVE settings usually applies. But MOST RESTRCITIVE when several enterprises.
 - For CODE REVIEW: Org must enable it. Automatic reviews per repo for every pull request. Member without a copilot license can get code reviews if admin enable AI credits per usage and code review for member without license policy.
-<img width="930" height="486" alt="image" src="https://github.com/user-attachments/assets/f43cfe4a-8e7f-433d-8eef-ed42badc6fc7" />
 
 <img width="1180" height="751" alt="image" src="https://github.com/user-attachments/assets/b42670d1-0fab-4ed6-8aa5-bf71d616f7e1" />
 
