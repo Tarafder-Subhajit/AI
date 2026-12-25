@@ -28,6 +28,9 @@ Overall explanation
 
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/06cf48ac-f4ad-4854-b7c6-b5ecd5eaaf37" />
 
+- A bilingual team plans to prompt Copilot Chat in English and another natural language. Which expectation is consistent with its documented language support?
+  Performance can differ because Copilot Chat is optimized primarily for English.
+
 
 
 
