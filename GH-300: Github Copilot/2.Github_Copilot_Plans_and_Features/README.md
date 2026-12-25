@@ -33,7 +33,8 @@
 <img width="515" height="347" alt="image" src="https://github.com/user-attachments/assets/38d6b10d-3487-4d86-ba56-c9e469ce8680" />
 <img width="987" height="572" alt="image" src="https://github.com/user-attachments/assets/95c3b934-be9c-4aeb-8af9-13a06950c933" />
 
-semantic indexing supports finding relevant code as context for the answer.
+<img width="920" height="462" alt="image" src="https://github.com/user-attachments/assets/fb050ac8-5450-406a-ace1-83013c9ea621" />
+
 
 - **Manage ignored files in copilot with .gitignore:**
 <img width="976" height="512" alt="image" src="https://github.com/user-attachments/assets/b778be3b-5e5d-48dd-8889-91e16630135a" />
@@ -95,6 +96,8 @@ semantic indexing supports finding relevant code as context for the answer.
 - For CODE REVIEW: Org must enable it. Automatic reviews per repo for every pull request. Member without a copilot license can get code reviews if admin enable AI credits per usage and code review for member without license policy.
 
 <img width="1180" height="751" alt="image" src="https://github.com/user-attachments/assets/b42670d1-0fab-4ed6-8aa5-bf71d616f7e1" />
+<img width="677" height="282" alt="image" src="https://github.com/user-attachments/assets/8a4b8e2a-630b-4a9b-ad9d-3ec16a316724" />
+
 
 
 
